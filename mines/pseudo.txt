@@ -1,0 +1,21 @@
+--Create row and col return func.
+--
+--void clickedSuare(int rows, int cols, int clickedSquare)
+--    checkForBomb()
+--    revealSquares()
+--
+--void checkForBomb(int rows, int cols, int clickedSquare)
+--    if clickedSquare is bomb run loseevent
+--
+--void revealSquares(int rows, int cols, int startSquare)
+--    reaveal square if no bomb
+--    reveal neighbours that arent bombs
+--    mark revealed squares as visited (if they are unvisited)
+--    add these squares to queue (if they were previously univisited)
+--    run reveal squares on each square in queue
+
+void loseEvent()
+    display explosion
+    revealMines()
+    stop game loop
+    close and free all game objects
